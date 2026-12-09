@@ -1,3 +1,2 @@
-build/*.o
-build/tmp
+build/
 partida.dat

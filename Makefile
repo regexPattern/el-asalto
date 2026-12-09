@@ -9,6 +9,7 @@ EJECUTABLE=$(BUILD_DIR)/asalto
 SCRIPT_COMPILACION_TABLEROS=$(UTILS_DIR)/compilar-tableros
 
 $(BUILD_DIR)/%.o: $(SRC_DIR)/%.asm
+	@mkdir -p $(BUILD_DIR)
 	@nasm -f elf64 -g -F dwarf -o $@ $<
 
 $(EJECUTABLE): $(ARCHIVOS_OBJ)
